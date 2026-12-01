@@ -35,8 +35,8 @@
   "allAtoms": [
     {
       "atomType": "Molecule",
-      "x": 0.2745,
-      "y": 0.4048,
+      "x": 0.2242,
+      "y": 0.3214,
       "uniqueID": "id-140",
       "name": "SideFrame",
       "ioValues": [
@@ -82,8 +82,8 @@
         },
         {
           "atomType": "Rectangle",
-          "x": 0.244,
-          "y": 0.2232,
+          "x": 0.2513,
+          "y": 0.25,
           "uniqueID": "id-144",
           "ioValues": [
             {
@@ -93,8 +93,8 @@
             },
             {
               "name": "y length",
-              "ioValue": 70,
-              "currentEquation": "10"
+              "ioValue": 75,
+              "currentEquation": "ShedHeight + 5"
             }
           ]
         },
@@ -162,8 +162,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.3657,
-          "y": 0.3839,
+          "x": 0.3505,
+          "y": 0.256,
           "uniqueID": "id-200",
           "ioValues": [
             {
@@ -188,8 +188,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.5304,
-          "y": 0.1964,
+          "x": 0.4557,
+          "y": 0.1786,
           "uniqueID": "id-206",
           "ioValues": [
             {
@@ -214,8 +214,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.4683,
-          "y": 0.3631,
+          "x": 0.4643,
+          "y": 0.4494,
           "uniqueID": "id-212",
           "ioValues": [
             {
@@ -239,8 +239,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.6329,
-          "y": 0.3661,
+          "x": 0.5582,
+          "y": 0.2679,
           "uniqueID": "id-218",
           "ioValues": [
             {
@@ -337,8 +337,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.5417,
-          "y": 0.5536,
+          "x": 0.422,
+          "y": 0.6458,
           "uniqueID": "id-266",
           "ioValues": [
             {
@@ -362,8 +362,8 @@
         },
         {
           "atomType": "Difference",
-          "x": 0.6812,
-          "y": 0.503,
+          "x": 0.6296,
+          "y": 0.5476,
           "uniqueID": "id-273",
           "ioValues": [
             {
@@ -378,8 +378,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.713,
-          "y": 0.2232,
+          "x": 0.7149,
+          "y": 0.2202,
           "uniqueID": "id-277",
           "ioValues": [
             {
@@ -444,8 +444,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.6104,
-          "y": 0.7946,
+          "x": 0.6131,
+          "y": 0.8036,
           "uniqueID": "id-295",
           "ioValues": [
             {
@@ -486,7 +486,7 @@
         {
           "atomType": "Rotate",
           "x": 0.8399,
-          "y": 0.4762,
+          "y": 0.503,
           "uniqueID": "id-315",
           "ioValues": [
             {
@@ -512,7 +512,7 @@
         {
           "atomType": "Move",
           "x": 0.877,
-          "y": 0.6577,
+          "y": 0.6845,
           "uniqueID": "id-321",
           "ioValues": [
             {
@@ -543,14 +543,9 @@
           "ap2ID": "id-200"
         },
         {
-          "ap2Name": "Shape3",
+          "ap2Name": "Shape 1",
           "ap1ID": "id-178",
           "ap2ID": "id-218"
-        },
-        {
-          "ap2Name": "y length",
-          "ap1ID": "id-197",
-          "ap2ID": "id-144"
         },
         {
           "ap2Name": "geometry",
@@ -563,12 +558,12 @@
           "ap2ID": "id-212"
         },
         {
-          "ap2Name": "Shape2",
+          "ap2Name": "Shape3",
           "ap1ID": "id-206",
           "ap2ID": "id-218"
         },
         {
-          "ap2Name": "Shape 1",
+          "ap2Name": "Shape2",
           "ap1ID": "id-212",
           "ap2ID": "id-218"
         },
@@ -1302,8 +1297,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.8433,
-      "y": 0.3869,
+      "x": 0.8459,
+      "y": 0.4256,
       "uniqueID": "id-442",
       "ioValues": [
         {
@@ -2074,8 +2069,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3995,
-      "y": 0.6548,
+      "x": 0.4173,
+      "y": 0.7113,
       "uniqueID": "id-603",
       "name": "ShedRoof1",
       "topLevel": false,
@@ -3628,8 +3623,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.8598,
-      "y": 0.747,
+      "x": 0.8651,
+      "y": 0.7619,
       "uniqueID": "id-812",
       "ioValues": [
         {
