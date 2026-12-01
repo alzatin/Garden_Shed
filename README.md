@@ -8,6 +8,8 @@
 
 - **ShedDepth** (number)
 - **ShedWidth** (number)
+- **FootClearance** (number)
+- **ShedHeight** (number)
 
 
 

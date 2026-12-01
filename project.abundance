@@ -7,10 +7,21 @@
   "ioValues": [
     {
       "name": "ShedDepth",
-      "ioValue": 10
+      "ioValue": 24,
+      "currentEquation": "24"
     },
     {
       "name": "ShedWidth",
+      "ioValue": 96,
+      "currentEquation": "96"
+    },
+    {
+      "name": "FootClearance",
+      "ioValue": 2.5,
+      "currentEquation": "2.5"
+    },
+    {
+      "name": "ShedHeight",
       "ioValue": 10
     }
   ],
@@ -18,21 +29,30 @@
   "allAtoms": [
     {
       "atomType": "Molecule",
-      "x": 0.2149,
-      "y": 0.6667,
+      "x": 0.213,
+      "y": 0.6696,
       "uniqueID": "id-140",
       "name": "SideFrame",
       "ioValues": [
         {
-          "name": "Shed",
-          "ioValue": 10
-        },
-        {
           "name": "ShedDepth",
-          "ioValue": 10
+          "ioValue": 24
         },
         {
           "name": "ShedWidth",
+          "ioValue": 96
+        },
+        {
+          "name": "FootClearance",
+          "ioValue": 2.5
+        },
+        {
+          "name": "LumberWidth",
+          "ioValue": 3.5,
+          "currentEquation": "3.5"
+        },
+        {
+          "name": "ShedHeight",
           "ioValue": 10
         }
       ],
@@ -52,18 +72,18 @@
         },
         {
           "atomType": "Rectangle",
-          "x": 0.2817,
-          "y": 0.7857,
+          "x": 0.2612,
+          "y": 0.4048,
           "uniqueID": "id-144",
           "ioValues": [
             {
               "name": "x length",
-              "ioValue": 12,
-              "currentEquation": "12"
+              "ioValue": 3.5,
+              "currentEquation": "LumberWidth"
             },
             {
               "name": "y length",
-              "ioValue": 10,
+              "ioValue": 96,
               "currentEquation": "10"
             }
           ]
@@ -71,15 +91,7 @@
         {
           "atomType": "Input",
           "x": 0.0254,
-          "y": 0.3363,
-          "uniqueID": "id-148",
-          "name": "Shed",
-          "options": []
-        },
-        {
-          "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.4286,
+          "y": 0.4167,
           "uniqueID": "id-157",
           "name": "ShedDepth",
           "type": "number",
@@ -93,9 +105,59 @@
           "name": "ShedWidth",
           "type": "number",
           "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.6132,
+          "uniqueID": "id-169",
+          "name": "FootClearance",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Rectangle",
+          "x": 0.254,
+          "y": 0.7768,
+          "uniqueID": "id-178",
+          "ioValues": [
+            {
+              "name": "x length",
+              "ioValue": 24,
+              "currentEquation": "ShedDepth"
+            },
+            {
+              "name": "y length",
+              "ioValue": 3.5,
+              "currentEquation": "LumberWidth"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.7055,
+          "uniqueID": "id-182",
+          "name": "LumberWidth",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.3065,
+          "uniqueID": "id-197",
+          "name": "ShedHeight",
+          "type": "number",
+          "options": []
         }
       ],
-      "allConnectors": [],
+      "allConnectors": [
+        {
+          "ap2Name": "y length",
+          "ap1ID": "id-160",
+          "ap2ID": "id-144"
+        }
+      ],
       "fileTypeVersion": 1
     },
     {
@@ -112,6 +174,22 @@
       "y": 0.4256,
       "uniqueID": "id-154",
       "name": "ShedWidth",
+      "options": []
+    },
+    {
+      "atomType": "Input",
+      "x": 0.0254,
+      "y": 0.5179,
+      "uniqueID": "id-166",
+      "name": "FootClearance",
+      "options": []
+    },
+    {
+      "atomType": "Input",
+      "x": 0.0254,
+      "y": 0.6103,
+      "uniqueID": "id-194",
+      "name": "ShedHeight",
       "options": []
     },
     {
@@ -531,6 +609,16 @@
     {
       "ap2Name": "ShedWidth",
       "ap1ID": "id-154",
+      "ap2ID": "id-140"
+    },
+    {
+      "ap2Name": "FootClearance",
+      "ap1ID": "id-166",
+      "ap2ID": "id-140"
+    },
+    {
+      "ap2Name": "ShedHeight",
+      "ap1ID": "id-194",
       "ap2ID": "id-140"
     }
   ],
