@@ -35,8 +35,8 @@
   "allAtoms": [
     {
       "atomType": "Molecule",
-      "x": 0.2976,
-      "y": 0.6101,
+      "x": 0.2712,
+      "y": 0.4315,
       "uniqueID": "id-140",
       "name": "SideFrame",
       "ioValues": [
@@ -511,8 +511,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.8843,
-          "y": 0.7054,
+          "x": 0.8763,
+          "y": 0.6964,
           "uniqueID": "id-321",
           "ioValues": [
             {
@@ -525,13 +525,12 @@
             },
             {
               "name": "yDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": -0.5,
+              "currentEquation": "-.5"
             },
             {
               "name": "zDist",
-              "ioValue": 1.5,
-              "currentEquation": "1.5"
+              "ioValue": 1.5
             }
           ]
         }
@@ -699,8 +698,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.463,
-      "y": 0.3393,
+      "x": 0.4511,
+      "y": 0.1577,
       "uniqueID": "id-333",
       "name": "PanelCutOut",
       "topLevel": false,
@@ -1302,8 +1301,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.791,
-      "y": 0.4048,
+      "x": 0.8135,
+      "y": 0.3304,
       "uniqueID": "id-442",
       "ioValues": [
         {
@@ -1330,8 +1329,8 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.5,
-      "y": 0.619,
+      "x": 0.463,
+      "y": 0.3512,
       "uniqueID": "id-461",
       "name": "Mirror",
       "ioValues": [
@@ -1643,8 +1642,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.6111,
-      "y": 0.6786,
+      "x": 0.5542,
+      "y": 0.4643,
       "uniqueID": "id-502",
       "ioValues": [
         {
@@ -1657,8 +1656,8 @@
         },
         {
           "name": "yDist",
-          "ioValue": -2,
-          "currentEquation": "-2"
+          "ioValue": -2.5,
+          "currentEquation": "-2.5"
         },
         {
           "name": "zDist",
@@ -1668,8 +1667,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.7024,
-      "y": 0.7857,
+      "x": 0.6673,
+      "y": 0.4821,
       "uniqueID": "id-508",
       "ioValues": [
         {
@@ -1692,8 +1691,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.7275,
-      "y": 0.5893,
+      "x": 0.752,
+      "y": 0.4524,
       "uniqueID": "id-515",
       "ioValues": [
         {
@@ -1717,8 +1716,73 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2989,
-      "y": 0.3185,
+      "x": 0.3036,
+      "y": 0.753,
+      "uniqueID": "id-522",
+      "name": "Molecule",
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-524",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Rectangle",
+          "x": 0.1561,
+          "y": 0.7262,
+          "uniqueID": "id-526",
+          "ioValues": [
+            {
+              "name": "x length",
+              "ioValue": 3.5,
+              "currentEquation": "3.5"
+            },
+            {
+              "name": "y length",
+              "ioValue": 10,
+              "currentEquation": "10"
+            }
+          ]
+        },
+        {
+          "atomType": "Extrude",
+          "x": 0.2692,
+          "y": 0.503,
+          "uniqueID": "id-530",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "height",
+              "ioValue": 1.5,
+              "currentEquation": "1.5"
+            }
+          ]
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-526",
+          "ap2ID": "id-530"
+        }
+      ],
+      "fileTypeVersion": 1
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.3313,
+      "y": 0.244,
       "uniqueID": "id-7",
       "name": "Grooved Panel",
       "ioValues": [
@@ -2156,6 +2220,11 @@
       "ap2Name": "Shape",
       "ap1ID": "id-333",
       "ap2ID": "id-461"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-442",
+      "ap2ID": "id-2"
     },
     {
       "ap2Name": "geometry",
