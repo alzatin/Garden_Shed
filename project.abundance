@@ -699,8 +699,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4511,
-      "y": 0.1577,
+      "x": 0.42,
+      "y": 0.1756,
       "uniqueID": "id-333",
       "name": "PanelCutOut",
       "topLevel": false,
@@ -1302,8 +1302,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.8909,
-      "y": 0.378,
+      "x": 0.8433,
+      "y": 0.3869,
       "uniqueID": "id-442",
       "ioValues": [
         {
@@ -2074,8 +2074,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4001,
-      "y": 0.6458,
+      "x": 0.3995,
+      "y": 0.6548,
       "uniqueID": "id-603",
       "name": "ShedRoof1",
       "topLevel": false,
@@ -3051,8 +3051,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3036,
-      "y": 0.8482,
+      "x": 0.3069,
+      "y": 0.869,
       "uniqueID": "id-707",
       "name": "Back",
       "topLevel": false,
@@ -3071,8 +3071,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.248,
-          "y": 0.4256,
+          "x": 0.246,
+          "y": 0.4107,
           "uniqueID": "id-712",
           "name": "Grooved Panel",
           "ioValues": [
@@ -3083,8 +3083,8 @@
             },
             {
               "name": "HeightPanel",
-              "ioValue": 60,
-              "currentEquation": "ShedHeight-10"
+              "ioValue": 52,
+              "currentEquation": "ShedHeight-18"
             }
           ],
           "topLevel": false,
@@ -3314,7 +3314,7 @@
                 },
                 {
                   "name": "y length",
-                  "ioValue": 60
+                  "ioValue": 52
                 }
               ]
             },
@@ -3330,7 +3330,7 @@
                 },
                 {
                   "name": "y length",
-                  "ioValue": 60
+                  "ioValue": 52
                 }
               ]
             },
@@ -3460,8 +3460,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.3981,
-          "y": 0.6012,
+          "x": 0.3975,
+          "y": 0.619,
           "uniqueID": "id-781",
           "ioValues": [
             {
@@ -3535,8 +3535,8 @@
         },
         {
           "atomType": "Rotate",
-          "x": 0.6653,
-          "y": 0.4583,
+          "x": 0.6607,
+          "y": 0.4911,
           "uniqueID": "id-799",
           "ioValues": [
             {
@@ -3561,8 +3561,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.7731,
-          "y": 0.4167,
+          "x": 0.7672,
+          "y": 0.3839,
           "uniqueID": "id-805",
           "ioValues": [
             {
@@ -3571,8 +3571,8 @@
             },
             {
               "name": "xDist",
-              "ioValue": 12,
-              "currentEquation": "ShedDepth/2"
+              "ioValue": 10,
+              "currentEquation": "ShedDepth/2 - 2"
             },
             {
               "name": "yDist",
@@ -3581,8 +3581,8 @@
             },
             {
               "name": "zDist",
-              "ioValue": 35,
-              "currentEquation": "ShedHeight/2"
+              "ioValue": 26,
+              "currentEquation": "ShedHeight/2 - 9"
             }
           ]
         }
@@ -3617,9 +3617,42 @@
           "ap2Name": "geometry",
           "ap1ID": "id-799",
           "ap2ID": "id-805"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-805",
+          "ap2ID": "id-709"
         }
       ],
       "fileTypeVersion": 1
+    },
+    {
+      "atomType": "Assembly",
+      "x": 0.8598,
+      "y": 0.747,
+      "uniqueID": "id-812",
+      "ioValues": [
+        {
+          "name": "makeDisjoint",
+          "ioValue": true
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape4",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
     }
   ],
   "allConnectors": [
@@ -3669,9 +3702,9 @@
       "ap2ID": "id-554"
     },
     {
-      "ap2Name": "number or geometry",
+      "ap2Name": "Shape2",
       "ap1ID": "id-442",
-      "ap2ID": "id-2"
+      "ap2ID": "id-812"
     },
     {
       "ap2Name": "geometry",
@@ -3707,6 +3740,21 @@
       "ap2Name": "Shape5",
       "ap1ID": "id-561",
       "ap2ID": "id-442"
+    },
+    {
+      "ap2Name": "Shape3",
+      "ap1ID": "id-603",
+      "ap2ID": "id-812"
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-707",
+      "ap2ID": "id-812"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-812",
+      "ap2ID": "id-2"
     }
   ],
   "unitsKey": "Inches",
