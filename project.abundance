@@ -1717,8 +1717,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2996,
-      "y": 0.6756,
+      "x": 0.289,
+      "y": 0.6607,
       "uniqueID": "id-522",
       "name": "Horizontals",
       "topLevel": false,
@@ -1797,9 +1797,35 @@
         },
         {
           "atomType": "Move",
-          "x": 0.7996,
-          "y": 0.5982,
+          "x": 0.791,
+          "y": 0.5714,
           "uniqueID": "id-540",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": -12,
+              "currentEquation": "-ShedDepth/2"
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0
+            },
+            {
+              "name": "zDist",
+              "ioValue": 1.75,
+              "currentEquation": "3.5/2"
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.7321,
+          "y": 0.2887,
+          "uniqueID": "id-571",
           "ioValues": [
             {
               "name": "geometry",
@@ -1818,6 +1844,30 @@
               "name": "zDist",
               "ioValue": 1.75,
               "currentEquation": "3.5/2"
+            }
+          ]
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.8598,
+          "y": 0.4018,
+          "uniqueID": "id-577",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": true
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
         }
@@ -1839,8 +1889,23 @@
           "ap2ID": "id-540"
         },
         {
-          "ap2Name": "number or geometry",
+          "ap2Name": "geometry",
+          "ap1ID": "id-534",
+          "ap2ID": "id-571"
+        },
+        {
+          "ap2Name": "Shape2",
           "ap1ID": "id-540",
+          "ap2ID": "id-577"
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-571",
+          "ap2ID": "id-577"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-577",
           "ap2ID": "id-524"
         }
       ],
