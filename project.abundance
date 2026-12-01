@@ -4,8 +4,116 @@
   "y": 0,
   "uniqueID": "id-1",
   "name": "Garden_Shed",
+  "ioValues": [
+    {
+      "name": "ShedDepth",
+      "ioValue": 10
+    },
+    {
+      "name": "ShedWidth",
+      "ioValue": 10
+    }
+  ],
   "topLevel": true,
   "allAtoms": [
+    {
+      "atomType": "Molecule",
+      "x": 0.2149,
+      "y": 0.6667,
+      "uniqueID": "id-140",
+      "name": "SideFrame",
+      "ioValues": [
+        {
+          "name": "Shed",
+          "ioValue": 10
+        },
+        {
+          "name": "ShedDepth",
+          "ioValue": 10
+        },
+        {
+          "name": "ShedWidth",
+          "ioValue": 10
+        }
+      ],
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-142",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Rectangle",
+          "x": 0.2817,
+          "y": 0.7857,
+          "uniqueID": "id-144",
+          "ioValues": [
+            {
+              "name": "x length",
+              "ioValue": 12,
+              "currentEquation": "12"
+            },
+            {
+              "name": "y length",
+              "ioValue": 10,
+              "currentEquation": "10"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.3363,
+          "uniqueID": "id-148",
+          "name": "Shed",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.4286,
+          "uniqueID": "id-157",
+          "name": "ShedDepth",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.5209,
+          "uniqueID": "id-160",
+          "name": "ShedWidth",
+          "type": "number",
+          "options": []
+        }
+      ],
+      "allConnectors": [],
+      "fileTypeVersion": 1
+    },
+    {
+      "atomType": "Input",
+      "x": 0.0254,
+      "y": 0.3333,
+      "uniqueID": "id-151",
+      "name": "ShedDepth",
+      "options": []
+    },
+    {
+      "atomType": "Input",
+      "x": 0.0254,
+      "y": 0.4256,
+      "uniqueID": "id-154",
+      "name": "ShedWidth",
+      "options": []
+    },
     {
       "atomType": "Output",
       "x": 0.98,
@@ -414,7 +522,18 @@
       "fileTypeVersion": 1
     }
   ],
-  "allConnectors": [],
+  "allConnectors": [
+    {
+      "ap2Name": "ShedDepth",
+      "ap1ID": "id-151",
+      "ap2ID": "id-140"
+    },
+    {
+      "ap2Name": "ShedWidth",
+      "ap1ID": "id-154",
+      "ap2ID": "id-140"
+    }
+  ],
   "unitsKey": "Inches",
   "fileTypeVersion": 1,
   "filetypeVersion": 1

@@ -4,6 +4,12 @@
 
 ![](/project.png)
 
+## Inputs
+
+- **ShedDepth** (number)
+- **ShedWidth** (number)
+
+
 
 
  
