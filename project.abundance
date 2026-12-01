@@ -22,15 +22,21 @@
     },
     {
       "name": "ShedHeight",
-      "ioValue": 10
+      "ioValue": 70,
+      "currentEquation": "70"
+    },
+    {
+      "name": "roofPitch",
+      "ioValue": 30,
+      "currentEquation": "30"
     }
   ],
   "topLevel": true,
   "allAtoms": [
     {
       "atomType": "Molecule",
-      "x": 0.213,
-      "y": 0.6696,
+      "x": 0.3095,
+      "y": 0.5149,
       "uniqueID": "id-140",
       "name": "SideFrame",
       "ioValues": [
@@ -53,7 +59,7 @@
         },
         {
           "name": "ShedHeight",
-          "ioValue": 10
+          "ioValue": 70
         }
       ],
       "topLevel": false,
@@ -72,8 +78,8 @@
         },
         {
           "atomType": "Rectangle",
-          "x": 0.2612,
-          "y": 0.4048,
+          "x": 0.252,
+          "y": 0.378,
           "uniqueID": "id-144",
           "ioValues": [
             {
@@ -83,7 +89,7 @@
             },
             {
               "name": "y length",
-              "ioValue": 96,
+              "ioValue": 70,
               "currentEquation": "10"
             }
           ]
@@ -117,8 +123,8 @@
         },
         {
           "atomType": "Rectangle",
-          "x": 0.254,
-          "y": 0.7768,
+          "x": 0.3115,
+          "y": 0.6964,
           "uniqueID": "id-178",
           "ioValues": [
             {
@@ -144,18 +150,175 @@
         {
           "atomType": "Input",
           "x": 0.0254,
-          "y": 0.3065,
+          "y": 0.3095,
           "uniqueID": "id-197",
           "name": "ShedHeight",
           "type": "number",
           "options": []
+        },
+        {
+          "atomType": "Move",
+          "x": 0.3657,
+          "y": 0.3839,
+          "uniqueID": "id-200",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 0
+            },
+            {
+              "name": "yDist",
+              "ioValue": 35,
+              "currentEquation": "ShedHeight/2"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0,
+              "currentEquation": "0"
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.4802,
+          "y": 0.2292,
+          "uniqueID": "id-206",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": -10.25,
+              "currentEquation": "-ShedDepth/2 + LumberWidth/2"
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0,
+              "currentEquation": "0"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.4649,
+          "y": 0.4792,
+          "uniqueID": "id-212",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 10.25,
+              "currentEquation": "ShedDepth/2 - LumberWidth/2"
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.6078,
+          "y": 0.3661,
+          "uniqueID": "id-218",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": true
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape4",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Extrude",
+          "x": 0.7295,
+          "y": 0.4762,
+          "uniqueID": "id-225",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "height",
+              "ioValue": 1.5,
+              "currentEquation": "1.5"
+            }
+          ]
         }
       ],
       "allConnectors": [
         {
+          "ap2Name": "geometry",
+          "ap1ID": "id-144",
+          "ap2ID": "id-200"
+        },
+        {
+          "ap2Name": "Shape3",
+          "ap1ID": "id-178",
+          "ap2ID": "id-218"
+        },
+        {
           "ap2Name": "y length",
-          "ap1ID": "id-160",
+          "ap1ID": "id-197",
           "ap2ID": "id-144"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-200",
+          "ap2ID": "id-206"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-200",
+          "ap2ID": "id-212"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-206",
+          "ap2ID": "id-218"
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-212",
+          "ap2ID": "id-218"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-218",
+          "ap2ID": "id-225"
         }
       ],
       "fileTypeVersion": 1
@@ -205,9 +368,17 @@
       ]
     },
     {
+      "atomType": "Input",
+      "x": 0.0254,
+      "y": 0.7026,
+      "uniqueID": "id-229",
+      "name": "roofPitch",
+      "options": []
+    },
+    {
       "atomType": "Molecule",
-      "x": 0.2374,
-      "y": 0.3393,
+      "x": 0.3022,
+      "y": 0.3006,
       "uniqueID": "id-7",
       "name": "Grooved Panel",
       "ioValues": [

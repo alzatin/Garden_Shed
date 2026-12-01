@@ -10,6 +10,7 @@
 - **ShedWidth** (number)
 - **FootClearance** (number)
 - **ShedHeight** (number)
+- **roofPitch** (number)
 
 
 
