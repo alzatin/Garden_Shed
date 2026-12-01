@@ -188,8 +188,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.4841,
-          "y": 0.256,
+          "x": 0.5304,
+          "y": 0.1964,
           "uniqueID": "id-206",
           "ioValues": [
             {
@@ -214,8 +214,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.4716,
-          "y": 0.4881,
+          "x": 0.4683,
+          "y": 0.3631,
           "uniqueID": "id-212",
           "ioValues": [
             {
@@ -239,8 +239,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.6217,
-          "y": 0.4524,
+          "x": 0.6329,
+          "y": 0.3661,
           "uniqueID": "id-218",
           "ioValues": [
             {
@@ -267,8 +267,8 @@
         },
         {
           "atomType": "Extrude",
-          "x": 0.8181,
-          "y": 0.369,
+          "x": 0.8452,
+          "y": 0.247,
           "uniqueID": "id-225",
           "ioValues": [
             {
@@ -311,8 +311,8 @@
         },
         {
           "atomType": "Rotate",
-          "x": 0.3499,
-          "y": 0.6131,
+          "x": 0.3565,
+          "y": 0.6042,
           "uniqueID": "id-260",
           "ioValues": [
             {
@@ -337,8 +337,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.5265,
-          "y": 0.625,
+          "x": 0.5417,
+          "y": 0.5536,
           "uniqueID": "id-266",
           "ioValues": [
             {
@@ -351,8 +351,8 @@
             },
             {
               "name": "yDist",
-              "ioValue": 60,
-              "currentEquation": "ShedHeight - 10"
+              "ioValue": 56.5,
+              "currentEquation": "ShedHeight - 13.5"
             },
             {
               "name": "zDist",
@@ -362,8 +362,8 @@
         },
         {
           "atomType": "Difference",
-          "x": 0.6574,
-          "y": 0.7321,
+          "x": 0.6812,
+          "y": 0.503,
           "uniqueID": "id-273",
           "ioValues": [
             {
@@ -378,8 +378,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.7672,
-          "y": 0.5476,
+          "x": 0.7599,
+          "y": 0.2262,
           "uniqueID": "id-277",
           "ioValues": [
             {
@@ -402,19 +402,19 @@
         },
         {
           "atomType": "Rectangle",
-          "x": 0.3353,
-          "y": 0.8661,
+          "x": 0.3287,
+          "y": 0.8988,
           "uniqueID": "id-285",
           "ioValues": [
             {
               "name": "x length",
-              "ioValue": 24,
-              "currentEquation": "ShedDepth *1."
+              "ioValue": 48,
+              "currentEquation": "ShedDepth *2"
             },
             {
               "name": "y length",
-              "ioValue": 3.5,
-              "currentEquation": "LumberWidth"
+              "ioValue": 20,
+              "currentEquation": "20"
             }
           ]
         },
@@ -444,8 +444,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.5403,
-          "y": 0.8244,
+          "x": 0.6138,
+          "y": 0.7798,
           "uniqueID": "id-295",
           "ioValues": [
             {
@@ -458,8 +458,74 @@
             },
             {
               "name": "yDist",
-              "ioValue": 60,
-              "currentEquation": "ShedHeight - 10"
+              "ioValue": 70,
+              "currentEquation": "ShedHeight"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Difference",
+          "x": 0.7665,
+          "y": 0.5774,
+          "uniqueID": "id-301",
+          "ioValues": [
+            {
+              "name": "retain",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "remove",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Rotate",
+          "x": 0.8532,
+          "y": 0.5714,
+          "uniqueID": "id-315",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "x-axis degrees",
+              "ioValue": 90,
+              "currentEquation": "90"
+            },
+            {
+              "name": "y-axis degrees",
+              "ioValue": 0,
+              "currentEquation": "0"
+            },
+            {
+              "name": "z-axis degrees",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.7467,
+          "y": 0.8988,
+          "uniqueID": "id-321",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 0
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0
             },
             {
               "name": "zDist",
@@ -515,6 +581,16 @@
           "ap2ID": "id-277"
         },
         {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-225",
+          "ap2ID": "id-142"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-225",
+          "ap2ID": "id-315"
+        },
+        {
           "ap2Name": "geometry",
           "ap1ID": "id-256",
           "ap2ID": "id-260"
@@ -523,11 +599,6 @@
           "ap2Name": "geometry",
           "ap1ID": "id-260",
           "ap2ID": "id-266"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-260",
-          "ap2ID": "id-295"
         },
         {
           "ap2Name": "retain",
@@ -540,14 +611,34 @@
           "ap2ID": "id-277"
         },
         {
-          "ap2Name": "geometry",
+          "ap2Name": "retain",
           "ap1ID": "id-277",
-          "ap2ID": "id-225"
+          "ap2ID": "id-301"
         },
         {
           "ap2Name": "geometry",
           "ap1ID": "id-285",
           "ap2ID": "id-289"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-289",
+          "ap2ID": "id-295"
+        },
+        {
+          "ap2Name": "remove",
+          "ap1ID": "id-295",
+          "ap2ID": "id-301"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-301",
+          "ap2ID": "id-225"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-315",
+          "ap2ID": "id-321"
         }
       ],
       "fileTypeVersion": 1
