@@ -1712,8 +1712,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3128,
-      "y": 0.5655,
+      "x": 0.3056,
+      "y": 0.4494,
       "uniqueID": "id-522",
       "name": "Horizontals",
       "topLevel": false,
@@ -2069,8 +2069,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4173,
-      "y": 0.7113,
+      "x": 0.4286,
+      "y": 0.5893,
       "uniqueID": "id-603",
       "name": "ShedRoof1",
       "topLevel": false,
@@ -3046,8 +3046,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3069,
-      "y": 0.869,
+      "x": 0.2798,
+      "y": 0.6905,
       "uniqueID": "id-707",
       "name": "Back",
       "topLevel": false,
@@ -3648,6 +3648,30 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.3757,
+      "y": 0.7738,
+      "uniqueID": "id-822",
+      "name": "Door",
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-824",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        }
+      ],
+      "allConnectors": [],
+      "fileTypeVersion": 1
     }
   ],
   "allConnectors": [
