@@ -35,8 +35,8 @@
   "allAtoms": [
     {
       "atomType": "Molecule",
-      "x": 0.2725,
-      "y": 0.4196,
+      "x": 0.2745,
+      "y": 0.4048,
       "uniqueID": "id-140",
       "name": "SideFrame",
       "ioValues": [
