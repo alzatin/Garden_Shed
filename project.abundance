@@ -20,8 +20,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3604,
-      "y": 0.6012,
+      "x": 0.2374,
+      "y": 0.3393,
       "uniqueID": "id-7",
       "name": "Grooved Panel",
       "ioValues": [
@@ -369,6 +369,11 @@
           "ap2Name": "remove",
           "ap1ID": "id-113",
           "ap2ID": "id-136"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-136",
+          "ap2ID": "id-9"
         },
         {
           "ap2Name": "y length",
