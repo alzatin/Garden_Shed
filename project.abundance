@@ -35,8 +35,8 @@
   "allAtoms": [
     {
       "atomType": "Molecule",
-      "x": 0.2712,
-      "y": 0.4315,
+      "x": 0.2725,
+      "y": 0.4196,
       "uniqueID": "id-140",
       "name": "SideFrame",
       "ioValues": [
@@ -1301,8 +1301,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.8135,
-      "y": 0.3304,
+      "x": 0.8704,
+      "y": 0.375,
       "uniqueID": "id-442",
       "ioValues": [
         {
@@ -1311,10 +1311,6 @@
         },
         {
           "name": "Shape 1",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "Shape2",
           "ioValue": "__GEOMETRY_INPUT__"
         },
         {
@@ -1329,8 +1325,8 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.463,
-      "y": 0.3512,
+      "x": 0.537,
+      "y": 0.1667,
       "uniqueID": "id-461",
       "name": "Mirror",
       "ioValues": [
@@ -1642,8 +1638,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.5542,
-      "y": 0.4643,
+      "x": 0.6052,
+      "y": 0.1399,
       "uniqueID": "id-502",
       "ioValues": [
         {
@@ -1667,8 +1663,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.6673,
-      "y": 0.4821,
+      "x": 0.6726,
+      "y": 0.3155,
       "uniqueID": "id-508",
       "ioValues": [
         {
@@ -1691,8 +1687,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.752,
-      "y": 0.4524,
+      "x": 0.7758,
+      "y": 0.2708,
       "uniqueID": "id-515",
       "ioValues": [
         {
@@ -1705,8 +1701,8 @@
         },
         {
           "name": "yDist",
-          "ioValue": 70,
-          "currentEquation": "ShedWidth"
+          "ioValue": 35,
+          "currentEquation": "ShedWidth/2"
         },
         {
           "name": "zDist",
@@ -1716,10 +1712,10 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3036,
-      "y": 0.753,
+      "x": 0.295,
+      "y": 0.7113,
       "uniqueID": "id-522",
-      "name": "Molecule",
+      "name": "Horizontals",
       "topLevel": false,
       "allAtoms": [
         {
@@ -1736,8 +1732,8 @@
         },
         {
           "atomType": "Rectangle",
-          "x": 0.1561,
-          "y": 0.7262,
+          "x": 0.1515,
+          "y": 0.7619,
           "uniqueID": "id-526",
           "ioValues": [
             {
@@ -1747,15 +1743,15 @@
             },
             {
               "name": "y length",
-              "ioValue": 10,
-              "currentEquation": "10"
+              "ioValue": 70,
+              "currentEquation": "ShedWidth"
             }
           ]
         },
         {
           "atomType": "Extrude",
-          "x": 0.2692,
-          "y": 0.503,
+          "x": 0.3823,
+          "y": 0.5804,
           "uniqueID": "id-530",
           "ioValues": [
             {
@@ -1768,6 +1764,58 @@
               "currentEquation": "1.5"
             }
           ]
+        },
+        {
+          "atomType": "Rotate",
+          "x": 0.5992,
+          "y": 0.6786,
+          "uniqueID": "id-534",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "x-axis degrees",
+              "ioValue": 0
+            },
+            {
+              "name": "y-axis degrees",
+              "ioValue": 90,
+              "currentEquation": "90"
+            },
+            {
+              "name": "z-axis degrees",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.795,
+          "y": 0.5774,
+          "uniqueID": "id-540",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 12,
+              "currentEquation": "ShedDepth/2"
+            },
+            {
+              "name": "yDist",
+              "ioValue": 35,
+              "currentEquation": "ShedWidth/2"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 1.75,
+              "currentEquation": "3.5/2"
+            }
+          ]
         }
       ],
       "allConnectors": [
@@ -1775,9 +1823,73 @@
           "ap2Name": "geometry",
           "ap1ID": "id-526",
           "ap2ID": "id-530"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-530",
+          "ap2ID": "id-534"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-534",
+          "ap2ID": "id-540"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-540",
+          "ap2ID": "id-524"
         }
       ],
       "fileTypeVersion": 1
+    },
+    {
+      "atomType": "Assembly",
+      "x": 0.6567,
+      "y": 0.5476,
+      "uniqueID": "id-554",
+      "ioValues": [
+        {
+          "name": "makeDisjoint",
+          "ioValue": true
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Move",
+      "x": 0.7705,
+      "y": 0.4911,
+      "uniqueID": "id-561",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "xDist",
+          "ioValue": 0
+        },
+        {
+          "name": "yDist",
+          "ioValue": -35,
+          "currentEquation": "-ShedWidth/2"
+        },
+        {
+          "name": "zDist",
+          "ioValue": 0
+        }
+      ]
     },
     {
       "atomType": "Molecule",
@@ -2177,14 +2289,14 @@
   ],
   "allConnectors": [
     {
-      "ap2Name": "Shape 1",
-      "ap1ID": "id-140",
-      "ap2ID": "id-442"
-    },
-    {
       "ap2Name": "Shape2",
       "ap1ID": "id-140",
       "ap2ID": "id-508"
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-140",
+      "ap2ID": "id-554"
     },
     {
       "ap2Name": "ShedDepth",
@@ -2212,14 +2324,14 @@
       "ap2ID": "id-140"
     },
     {
-      "ap2Name": "Shape2",
-      "ap1ID": "id-333",
-      "ap2ID": "id-442"
-    },
-    {
       "ap2Name": "Shape",
       "ap1ID": "id-333",
       "ap2ID": "id-461"
+    },
+    {
+      "ap2Name": "Shape2",
+      "ap1ID": "id-333",
+      "ap2ID": "id-554"
     },
     {
       "ap2Name": "number or geometry",
@@ -2242,8 +2354,18 @@
       "ap2ID": "id-515"
     },
     {
-      "ap2Name": "Shape3",
+      "ap2Name": "Shape 1",
       "ap1ID": "id-515",
+      "ap2ID": "id-442"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-554",
+      "ap2ID": "id-561"
+    },
+    {
+      "ap2Name": "Shape3",
+      "ap1ID": "id-561",
       "ap2ID": "id-442"
     }
   ],
