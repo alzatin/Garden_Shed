@@ -77,8 +77,8 @@
         },
         {
           "atomType": "Rectangle",
-          "x": 0.2513,
-          "y": 0.1994,
+          "x": 0.256,
+          "y": 0.2351,
           "uniqueID": "id-144",
           "ioValues": [
             {
@@ -88,8 +88,35 @@
             },
             {
               "name": "y length",
-              "ioValue": 74,
-              "currentEquation": "ShedHeight + 4"
+              "ioValue": 70,
+              "currentEquation": "ShedHeight"
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.3545,
+          "y": 0.4583,
+          "uniqueID": "id-1513",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 0,
+              "currentEquation": "0"
+            },
+            {
+              "name": "yDist",
+              "ioValue": 1.75,
+              "currentEquation": "3.5/2"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0,
+              "currentEquation": "0"
             }
           ]
         },
@@ -122,8 +149,8 @@
         },
         {
           "atomType": "Rectangle",
-          "x": 0.2136,
-          "y": 0.4464,
+          "x": 0.2295,
+          "y": 0.506,
           "uniqueID": "id-178",
           "ioValues": [
             {
@@ -157,8 +184,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.3505,
-          "y": 0.256,
+          "x": 0.3571,
+          "y": 0.2411,
           "uniqueID": "id-200",
           "ioValues": [
             {
@@ -182,8 +209,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.4557,
-          "y": 0.1786,
+          "x": 0.4563,
+          "y": 0.1726,
           "uniqueID": "id-206",
           "ioValues": [
             {
@@ -232,8 +259,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.5602,
-          "y": 0.253,
+          "x": 0.5655,
+          "y": 0.2619,
           "uniqueID": "id-218",
           "ioValues": [
             {
@@ -303,8 +330,8 @@
         },
         {
           "atomType": "Rotate",
-          "x": 0.3558,
-          "y": 0.5298,
+          "x": 0.3538,
+          "y": 0.6994,
           "uniqueID": "id-260",
           "ioValues": [
             {
@@ -532,8 +559,13 @@
         },
         {
           "ap2Name": "Shape 1",
-          "ap1ID": "id-178",
+          "ap1ID": "id-1513",
           "ap2ID": "id-218"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-178",
+          "ap2ID": "id-1513"
         },
         {
           "ap2Name": "geometry",
