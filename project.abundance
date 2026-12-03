@@ -669,6 +669,22 @@
       "options": []
     },
     {
+      "atomType": "Tag",
+      "x": 0.6918,
+      "y": 0.9345,
+      "uniqueID": "id-1531",
+      "name": "Door",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "tags": [
+        "Door"
+      ]
+    },
+    {
       "atomType": "Input",
       "x": 0.0254,
       "y": 0.2462,
@@ -3651,19 +3667,20 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.334,
-      "y": 0.8899,
+      "x": 0.332,
+      "y": 0.9256,
       "uniqueID": "id-822",
       "name": "Door",
       "ioValues": [
         {
           "name": "Door_Height",
-          "ioValue": 65
+          "ioValue": 58.5,
+          "currentEquation": "58.5"
         },
         {
           "name": "Door_Width",
-          "ioValue": 28,
-          "currentEquation": "ShedWidth/2 - 7"
+          "ioValue": 31.5,
+          "currentEquation": "ShedWidth/2 - 3.5"
         }
       ],
       "topLevel": false,
@@ -3681,7 +3698,7 @@
             },
             {
               "name": "y length",
-              "ioValue": 65,
+              "ioValue": 58.5,
               "currentEquation": "Door_Height"
             }
           ]
@@ -3706,7 +3723,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 28,
+              "ioValue": 31.5,
               "currentEquation": "Door_Width"
             },
             {
@@ -3781,7 +3798,7 @@
             },
             {
               "name": "y length",
-              "ioValue": 24.5,
+              "ioValue": 28,
               "currentEquation": "Door_Width - 3.5"
             }
           ]
@@ -3850,12 +3867,12 @@
             },
             {
               "name": "xDist",
-              "ioValue": 14,
+              "ioValue": 15.75,
               "currentEquation": "Door_Width/2"
             },
             {
               "name": "yDist",
-              "ioValue": 30.75,
+              "ioValue": 27.5,
               "currentEquation": "Door_Height/2 - 3.5/2"
             },
             {
@@ -3930,7 +3947,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 14,
+              "ioValue": 15.75,
               "currentEquation": "Door_Width/2"
             },
             {
@@ -3956,12 +3973,12 @@
             },
             {
               "name": "xDist",
-              "ioValue": 14,
+              "ioValue": 15.75,
               "currentEquation": "Door_Width/2"
             },
             {
               "name": "yDist",
-              "ioValue": -30.75,
+              "ioValue": -27.5,
               "currentEquation": "-Door_Height/2 + 3.5/2"
             },
             {
@@ -3979,12 +3996,12 @@
           "ioValues": [
             {
               "name": "WidthPanel",
-              "ioValue": 28,
+              "ioValue": 31.5,
               "currentEquation": "Door_Width"
             },
             {
               "name": "HeightPanel",
-              "ioValue": 65,
+              "ioValue": 58.5,
               "currentEquation": "Door_Height"
             }
           ],
@@ -4211,11 +4228,11 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 28
+                  "ioValue": 31.5
                 },
                 {
                   "name": "y length",
-                  "ioValue": 65
+                  "ioValue": 58.5
                 }
               ]
             },
@@ -4231,7 +4248,7 @@
                 },
                 {
                   "name": "y length",
-                  "ioValue": 65
+                  "ioValue": 58.5
                 }
               ]
             },
@@ -4279,7 +4296,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -14,
+                  "ioValue": -15.75,
                   "currentEquation": "- WidthPanel /2"
                 },
                 {
@@ -4371,7 +4388,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 14,
+              "ioValue": 15.75,
               "currentEquation": "Door_Width/2"
             },
             {
@@ -4434,15 +4451,15 @@
             },
             {
               "name": "zDist",
-              "ioValue": 32.5,
+              "ioValue": 29.25,
               "currentEquation": "Door_Height/2"
             }
           ]
         },
         {
           "atomType": "Move",
-          "x": 0.8618,
-          "y": 0.3006,
+          "x": 0.8671,
+          "y": 0.3185,
           "uniqueID": "id-1519",
           "ioValues": [
             {
@@ -4461,8 +4478,8 @@
             },
             {
               "name": "zDist",
-              "ioValue": 32.5,
-              "currentEquation": "Door_Height/2"
+              "ioValue": 32.75,
+              "currentEquation": "Door_Height/2 + 3.5"
             }
           ]
         },
@@ -4635,6 +4652,11 @@
       "ap2ID": "id-140"
     },
     {
+      "ap2Name": "Shape4",
+      "ap1ID": "id-1531",
+      "ap2ID": "id-812"
+    },
+    {
       "ap2Name": "ShedWidth",
       "ap1ID": "id-154",
       "ap2ID": "id-140"
@@ -4720,9 +4742,9 @@
       "ap2ID": "id-2"
     },
     {
-      "ap2Name": "Shape4",
+      "ap2Name": "geometry",
       "ap1ID": "id-822",
-      "ap2ID": "id-812"
+      "ap2ID": "id-1531"
     }
   ],
   "unitsKey": "Inches",
