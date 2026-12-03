@@ -7,7 +7,8 @@
   "ioValues": [
     {
       "name": "ShedDepth",
-      "ioValue": 24
+      "ioValue": 48,
+      "currentEquation": "48"
     },
     {
       "name": "ShedWidth",
@@ -30,14 +31,14 @@
   "allAtoms": [
     {
       "atomType": "Molecule",
-      "x": 0.2242,
-      "y": 0.3214,
+      "x": 0.2262,
+      "y": 0.3363,
       "uniqueID": "id-140",
       "name": "SideFrame",
       "ioValues": [
         {
           "name": "ShedDepth",
-          "ioValue": 24
+          "ioValue": 48
         },
         {
           "name": "ShedWidth",
@@ -77,7 +78,7 @@
         {
           "atomType": "Rectangle",
           "x": 0.2513,
-          "y": 0.25,
+          "y": 0.1994,
           "uniqueID": "id-144",
           "ioValues": [
             {
@@ -87,8 +88,8 @@
             },
             {
               "name": "y length",
-              "ioValue": 75,
-              "currentEquation": "ShedHeight + 5"
+              "ioValue": 74,
+              "currentEquation": "ShedHeight + 4"
             }
           ]
         },
@@ -121,13 +122,13 @@
         },
         {
           "atomType": "Rectangle",
-          "x": 0.203,
-          "y": 0.4345,
+          "x": 0.2136,
+          "y": 0.4464,
           "uniqueID": "id-178",
           "ioValues": [
             {
               "name": "x length",
-              "ioValue": 24,
+              "ioValue": 48,
               "currentEquation": "ShedDepth"
             },
             {
@@ -191,7 +192,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": -10.25,
+              "ioValue": -22.25,
               "currentEquation": "-ShedDepth/2 + LumberWidth/2"
             },
             {
@@ -216,7 +217,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 10.25,
+              "ioValue": 22.25,
               "currentEquation": "ShedDepth/2 - LumberWidth/2"
             },
             {
@@ -231,8 +232,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.5582,
-          "y": 0.2679,
+          "x": 0.5602,
+          "y": 0.253,
           "uniqueID": "id-218",
           "ioValues": [
             {
@@ -284,13 +285,13 @@
         },
         {
           "atomType": "Rectangle",
-          "x": 0.2235,
-          "y": 0.6637,
+          "x": 0.2315,
+          "y": 0.6845,
           "uniqueID": "id-256",
           "ioValues": [
             {
               "name": "x length",
-              "ioValue": 24,
+              "ioValue": 48,
               "currentEquation": "ShedDepth *1."
             },
             {
@@ -302,8 +303,8 @@
         },
         {
           "atomType": "Rotate",
-          "x": 0.3181,
-          "y": 0.5893,
+          "x": 0.3558,
+          "y": 0.5298,
           "uniqueID": "id-260",
           "ioValues": [
             {
@@ -320,7 +321,8 @@
             },
             {
               "name": "z-axis degrees",
-              "ioValue": -30
+              "ioValue": -12,
+              "currentEquation": "-12"
             }
           ]
         },
@@ -367,8 +369,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.7149,
-          "y": 0.2202,
+          "x": 0.7183,
+          "y": 0.1964,
           "uniqueID": "id-277",
           "ioValues": [
             {
@@ -391,13 +393,13 @@
         },
         {
           "atomType": "Rectangle",
-          "x": 0.295,
-          "y": 0.753,
+          "x": 0.2976,
+          "y": 0.869,
           "uniqueID": "id-285",
           "ioValues": [
             {
               "name": "x length",
-              "ioValue": 48,
+              "ioValue": 96,
               "currentEquation": "ShedDepth *2"
             },
             {
@@ -408,8 +410,8 @@
         },
         {
           "atomType": "Rotate",
-          "x": 0.4345,
-          "y": 0.8601,
+          "x": 0.4372,
+          "y": 0.9345,
           "uniqueID": "id-289",
           "ioValues": [
             {
@@ -426,7 +428,8 @@
             },
             {
               "name": "z-axis degrees",
-              "ioValue": -30
+              "ioValue": -12,
+              "currentEquation": "-12"
             }
           ]
         },
@@ -474,7 +477,7 @@
         {
           "atomType": "Rotate",
           "x": 0.8399,
-          "y": 0.503,
+          "y": 0.494,
           "uniqueID": "id-315",
           "ioValues": [
             {
@@ -497,8 +500,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.877,
-          "y": 0.6845,
+          "x": 0.8816,
+          "y": 0.6905,
           "uniqueID": "id-321",
           "ioValues": [
             {
@@ -679,8 +682,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.42,
-      "y": 0.1756,
+      "x": 0.4272,
+      "y": 0.1815,
       "uniqueID": "id-333",
       "name": "PanelCutOut",
       "topLevel": false,
@@ -705,7 +708,7 @@
           "ioValues": [
             {
               "name": "x length",
-              "ioValue": 48,
+              "ioValue": 96,
               "currentEquation": "ShedDepth *2"
             },
             {
@@ -716,8 +719,8 @@
         },
         {
           "atomType": "Rotate",
-          "x": 0.3571,
-          "y": 0.3869,
+          "x": 0.3558,
+          "y": 0.4167,
           "uniqueID": "id-338",
           "ioValues": [
             {
@@ -734,7 +737,8 @@
             },
             {
               "name": "z-axis degrees",
-              "ioValue": -30
+              "ioValue": -12,
+              "currentEquation": "-12"
             }
           ]
         },
@@ -781,14 +785,14 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.4339,
-          "y": 0.6429,
+          "x": 0.4358,
+          "y": 0.6399,
           "uniqueID": "id-357",
           "name": "Grooved Panel",
           "ioValues": [
             {
               "name": "WidthPanel",
-              "ioValue": 24,
+              "ioValue": 48,
               "currentEquation": "ShedDepth"
             },
             {
@@ -1020,7 +1024,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 24
+                  "ioValue": 48
                 },
                 {
                   "name": "y length",
@@ -1088,7 +1092,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -12,
+                  "ioValue": -24,
                   "currentEquation": "- WidthPanel /2"
                 },
                 {
@@ -1170,8 +1174,8 @@
         },
         {
           "atomType": "Extrude",
-          "x": 0.588,
-          "y": 0.2976,
+          "x": 0.5933,
+          "y": 0.3333,
           "uniqueID": "id-426",
           "ioValues": [
             {
@@ -1695,7 +1699,7 @@
     {
       "atomType": "Molecule",
       "x": 0.3056,
-      "y": 0.4494,
+      "y": 0.503,
       "uniqueID": "id-522",
       "name": "Horizontals",
       "topLevel": false,
@@ -1781,7 +1785,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": -12,
+              "ioValue": -24,
               "currentEquation": "-ShedDepth/2"
             },
             {
@@ -1807,7 +1811,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 10.5,
+              "ioValue": 22.5,
               "currentEquation": "ShedDepth/2 - 1.5"
             },
             {
@@ -1889,7 +1893,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": -12,
+              "ioValue": -24,
               "currentEquation": "-ShedDepth/2"
             },
             {
@@ -1915,7 +1919,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 10.5,
+              "ioValue": 22.5,
               "currentEquation": "ShedDepth/2 - 1.5"
             },
             {
@@ -2077,7 +2081,7 @@
             },
             {
               "name": "HeightPanel",
-              "ioValue": 30,
+              "ioValue": 54,
               "currentEquation": "ShedDepth +6"
             }
           ],
@@ -2308,7 +2312,7 @@
                 },
                 {
                   "name": "y length",
-                  "ioValue": 30
+                  "ioValue": 54
                 }
               ]
             },
@@ -2324,7 +2328,7 @@
                 },
                 {
                   "name": "y length",
-                  "ioValue": 30
+                  "ioValue": 54
                 }
               ]
             },
@@ -2533,8 +2537,8 @@
         },
         {
           "atomType": "Rotate",
-          "x": 0.5509,
-          "y": 0.6696,
+          "x": 0.5483,
+          "y": 0.6726,
           "uniqueID": "id-694",
           "ioValues": [
             {
@@ -2543,7 +2547,8 @@
             },
             {
               "name": "x-axis degrees",
-              "ioValue": 30
+              "ioValue": 12,
+              "currentEquation": "12"
             },
             {
               "name": "y-axis degrees",
@@ -2622,8 +2627,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3393,
-      "y": 0.2351,
+      "x": 0.3433,
+      "y": 0.2202,
       "uniqueID": "id-7",
       "name": "Grooved Panel",
       "ioValues": [
@@ -3526,7 +3531,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 10,
+              "ioValue": 22,
               "currentEquation": "ShedDepth/2 - 2"
             },
             {
@@ -4387,7 +4392,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": -12,
+              "ioValue": -24,
               "currentEquation": "-ShedDepth/2"
             },
             {
