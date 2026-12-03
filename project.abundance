@@ -7,28 +7,23 @@
   "ioValues": [
     {
       "name": "ShedDepth",
-      "ioValue": 24,
-      "currentEquation": "24"
+      "ioValue": 24
     },
     {
       "name": "ShedWidth",
-      "ioValue": 70,
-      "currentEquation": "70"
+      "ioValue": 70
     },
     {
       "name": "FootClearance",
-      "ioValue": 2.5,
-      "currentEquation": "2.5"
+      "ioValue": 2.5
     },
     {
       "name": "ShedHeight",
-      "ioValue": 70,
-      "currentEquation": "70"
+      "ioValue": 70
     },
     {
       "name": "roofPitch",
-      "ioValue": 30,
-      "currentEquation": "30"
+      "ioValue": 30
     }
   ],
   "topLevel": true,
@@ -54,8 +49,7 @@
         },
         {
           "name": "LumberWidth",
-          "ioValue": 3.5,
-          "currentEquation": "3.5"
+          "ioValue": 3.5
         },
         {
           "name": "ShedHeight",
@@ -101,7 +95,7 @@
         {
           "atomType": "Input",
           "x": 0.0254,
-          "y": 0.4167,
+          "y": 0.1538,
           "uniqueID": "id-157",
           "name": "ShedDepth",
           "type": "number",
@@ -110,7 +104,7 @@
         {
           "atomType": "Input",
           "x": 0.0254,
-          "y": 0.5209,
+          "y": 0.2462,
           "uniqueID": "id-160",
           "name": "ShedWidth",
           "type": "number",
@@ -119,7 +113,7 @@
         {
           "atomType": "Input",
           "x": 0.0254,
-          "y": 0.6132,
+          "y": 0.3385,
           "uniqueID": "id-169",
           "name": "FootClearance",
           "type": "number",
@@ -146,7 +140,7 @@
         {
           "atomType": "Input",
           "x": 0.0254,
-          "y": 0.7055,
+          "y": 0.4308,
           "uniqueID": "id-182",
           "name": "LumberWidth",
           "options": []
@@ -154,7 +148,7 @@
         {
           "atomType": "Input",
           "x": 0.0254,
-          "y": 0.3095,
+          "y": 0.5231,
           "uniqueID": "id-197",
           "name": "ShedHeight",
           "type": "number",
@@ -181,8 +175,7 @@
             },
             {
               "name": "zDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             }
           ]
         },
@@ -203,8 +196,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "zDist",
@@ -277,15 +269,14 @@
             },
             {
               "name": "height",
-              "ioValue": 1.5,
-              "currentEquation": "1.5"
+              "ioValue": 1.5
             }
           ]
         },
         {
           "atomType": "Input",
           "x": 0.0254,
-          "y": 0.7978,
+          "y": 0.6154,
           "uniqueID": "id-232",
           "name": "roofPitch",
           "type": "number",
@@ -325,13 +316,11 @@
             },
             {
               "name": "y-axis degrees",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "z-axis degrees",
-              "ioValue": -30,
-              "currentEquation": "-30"
+              "ioValue": -30
             }
           ]
         },
@@ -413,8 +402,7 @@
             },
             {
               "name": "y length",
-              "ioValue": 20,
-              "currentEquation": "20"
+              "ioValue": 20
             }
           ]
         },
@@ -495,13 +483,11 @@
             },
             {
               "name": "x-axis degrees",
-              "ioValue": 90,
-              "currentEquation": "90"
+              "ioValue": 90
             },
             {
               "name": "y-axis degrees",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "z-axis degrees",
@@ -525,8 +511,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": -0.5,
-              "currentEquation": "-.5"
+              "ioValue": -0.5
             },
             {
               "name": "zDist",
@@ -643,7 +628,7 @@
     {
       "atomType": "Input",
       "x": 0.0254,
-      "y": 0.3333,
+      "y": 0.1538,
       "uniqueID": "id-151",
       "name": "ShedDepth",
       "options": []
@@ -651,7 +636,7 @@
     {
       "atomType": "Input",
       "x": 0.0254,
-      "y": 0.4256,
+      "y": 0.2462,
       "uniqueID": "id-154",
       "name": "ShedWidth",
       "options": []
@@ -659,7 +644,7 @@
     {
       "atomType": "Input",
       "x": 0.0254,
-      "y": 0.5179,
+      "y": 0.3385,
       "uniqueID": "id-166",
       "name": "FootClearance",
       "options": []
@@ -667,7 +652,7 @@
     {
       "atomType": "Input",
       "x": 0.0254,
-      "y": 0.6103,
+      "y": 0.4308,
       "uniqueID": "id-194",
       "name": "ShedHeight",
       "options": []
@@ -687,7 +672,7 @@
     {
       "atomType": "Input",
       "x": 0.0254,
-      "y": 0.7026,
+      "y": 0.5231,
       "uniqueID": "id-229",
       "name": "roofPitch",
       "options": []
@@ -1211,8 +1196,7 @@
             },
             {
               "name": "x-axis degrees",
-              "ioValue": 90,
-              "currentEquation": "90"
+              "ioValue": 90
             },
             {
               "name": "y-axis degrees",
@@ -1220,8 +1204,7 @@
             },
             {
               "name": "z-axis degrees",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             }
           ]
         },
@@ -1652,8 +1635,7 @@
         },
         {
           "name": "yDist",
-          "ioValue": -2.5,
-          "currentEquation": "-2.5"
+          "ioValue": -2.5
         },
         {
           "name": "zDist",
@@ -1738,8 +1720,7 @@
           "ioValues": [
             {
               "name": "x length",
-              "ioValue": 3.5,
-              "currentEquation": "3.5"
+              "ioValue": 3.5
             },
             {
               "name": "y length",
@@ -1760,8 +1741,7 @@
             },
             {
               "name": "height",
-              "ioValue": 1.5,
-              "currentEquation": "1.5"
+              "ioValue": 1.5
             }
           ]
         },
@@ -1781,8 +1761,7 @@
             },
             {
               "name": "y-axis degrees",
-              "ioValue": 90,
-              "currentEquation": "90"
+              "ioValue": 90
             },
             {
               "name": "z-axis degrees",
@@ -1890,13 +1869,11 @@
             },
             {
               "name": "y-axis degrees",
-              "ioValue": 90,
-              "currentEquation": "90"
+              "ioValue": 90
             },
             {
               "name": "z-axis degrees",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             }
           ]
         },
@@ -1917,8 +1894,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "zDist",
@@ -2523,8 +2499,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "zDist",
@@ -2568,18 +2543,15 @@
             },
             {
               "name": "x-axis degrees",
-              "ioValue": 30,
-              "currentEquation": "30"
+              "ioValue": 30
             },
             {
               "name": "y-axis degrees",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "z-axis degrees",
-              "ioValue": 90,
-              "currentEquation": "90"
+              "ioValue": 90
             }
           ]
         },
@@ -2599,8 +2571,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "zDist",
@@ -2658,13 +2629,11 @@
       "ioValues": [
         {
           "name": "WidthPanel",
-          "ioValue": 48,
-          "currentEquation": "48"
+          "ioValue": 48
         },
         {
           "name": "HeightPanel",
-          "ioValue": 96,
-          "currentEquation": "96"
+          "ioValue": 96
         }
       ],
       "topLevel": false,
@@ -2672,7 +2641,7 @@
         {
           "atomType": "Input",
           "x": 0.0254,
-          "y": 0.4167,
+          "y": 0.1538,
           "uniqueID": "id-11",
           "name": "WidthPanel",
           "options": []
@@ -2686,13 +2655,11 @@
           "ioValues": [
             {
               "name": "Distance",
-              "ioValue": 48,
-              "currentEquation": "48"
+              "ioValue": 48
             },
             {
               "name": "Spacing",
-              "ioValue": 4,
-              "currentEquation": "4"
+              "ioValue": 4
             }
           ],
           "topLevel": false,
@@ -2879,7 +2846,7 @@
         {
           "atomType": "Input",
           "x": 0.0254,
-          "y": 0.509,
+          "y": 0.2462,
           "uniqueID": "id-14",
           "name": "HeightPanel",
           "options": []
@@ -2908,8 +2875,7 @@
           "ioValues": [
             {
               "name": "x length",
-              "ioValue": 0.25,
-              "currentEquation": ".25"
+              "ioValue": 0.25
             },
             {
               "name": "y length",
@@ -2929,8 +2895,7 @@
             },
             {
               "name": "height",
-              "ioValue": 0.25,
-              "currentEquation": ".25"
+              "ioValue": 0.25
             }
           ]
         },
@@ -2946,8 +2911,7 @@
             },
             {
               "name": "height",
-              "ioValue": 0.5,
-              "currentEquation": ".5"
+              "ioValue": 0.5
             }
           ]
         },
@@ -2972,8 +2936,7 @@
             },
             {
               "name": "zDist",
-              "ioValue": 0.25,
-              "currentEquation": ".25"
+              "ioValue": 0.25
             }
           ]
         },
@@ -3495,8 +3458,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "zDist",
@@ -3540,8 +3502,7 @@
             },
             {
               "name": "x-axis degrees",
-              "ioValue": 90,
-              "currentEquation": "90"
+              "ioValue": 90
             },
             {
               "name": "y-axis degrees",
@@ -3549,8 +3510,7 @@
             },
             {
               "name": "z-axis degrees",
-              "ioValue": 90,
-              "currentEquation": "90"
+              "ioValue": 90
             }
           ]
         },
@@ -3571,8 +3531,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "zDist",
@@ -3651,12 +3610,142 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3757,
-      "y": 0.7738,
+      "x": 0.328,
+      "y": 0.878,
       "uniqueID": "id-822",
       "name": "Door",
+      "ioValues": [
+        {
+          "name": "Door_Height",
+          "ioValue": 68,
+          "currentEquation": "68"
+        },
+        {
+          "name": "Door_Width",
+          "ioValue": 18,
+          "currentEquation": "18"
+        }
+      ],
       "topLevel": false,
       "allAtoms": [
+        {
+          "atomType": "Rectangle",
+          "x": 0.2103,
+          "y": 0.5536,
+          "uniqueID": "id-1350",
+          "ioValues": [
+            {
+              "name": "x length",
+              "ioValue": 3.5,
+              "currentEquation": "3.5"
+            },
+            {
+              "name": "y length",
+              "ioValue": 68,
+              "currentEquation": "Door_Height"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.3601,
+          "uniqueID": "id-1354",
+          "name": "Door_Height",
+          "options": []
+        },
+        {
+          "atomType": "Move",
+          "x": 0.4246,
+          "y": 0.3601,
+          "uniqueID": "id-1357",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 20,
+              "currentEquation": "20"
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0,
+              "currentEquation": "0"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Extrude",
+          "x": 0.3168,
+          "y": 0.506,
+          "uniqueID": "id-1363",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "height",
+              "ioValue": 1.5,
+              "currentEquation": "1.5"
+            }
+          ]
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.5529,
+          "y": 0.4732,
+          "uniqueID": "id-1367",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": true
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Rectangle",
+          "x": 0.2917,
+          "y": 0.7827,
+          "uniqueID": "id-1373",
+          "ioValues": [
+            {
+              "name": "x length",
+              "ioValue": 3.5
+            },
+            {
+              "name": "y length",
+              "ioValue": 11,
+              "currentEquation": "Door_Width - 7"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.4524,
+          "uniqueID": "id-1377",
+          "name": "Door_Width",
+          "options": []
+        },
         {
           "atomType": "Output",
           "x": 0.98,
@@ -3670,7 +3759,28 @@
           ]
         }
       ],
-      "allConnectors": [],
+      "allConnectors": [
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1350",
+          "ap2ID": "id-1363"
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-1357",
+          "ap2ID": "id-1367"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1363",
+          "ap2ID": "id-1357"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-1363",
+          "ap2ID": "id-1367"
+        }
+      ],
       "fileTypeVersion": 1
     }
   ],
