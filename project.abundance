@@ -3630,8 +3630,8 @@
       "allAtoms": [
         {
           "atomType": "Rectangle",
-          "x": 0.2103,
-          "y": 0.5536,
+          "x": 0.2718,
+          "y": 0.2292,
           "uniqueID": "id-1350",
           "ioValues": [
             {
@@ -3656,8 +3656,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.4246,
-          "y": 0.3601,
+          "x": 0.4795,
+          "y": 0.2321,
           "uniqueID": "id-1357",
           "ioValues": [
             {
@@ -3666,8 +3666,8 @@
             },
             {
               "name": "xDist",
-              "ioValue": 20,
-              "currentEquation": "20"
+              "ioValue": 18,
+              "currentEquation": "Door_Width"
             },
             {
               "name": "yDist",
@@ -3682,8 +3682,8 @@
         },
         {
           "atomType": "Extrude",
-          "x": 0.3168,
-          "y": 0.506,
+          "x": 0.3472,
+          "y": 0.2173,
           "uniqueID": "id-1363",
           "ioValues": [
             {
@@ -3699,9 +3699,162 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.5529,
-          "y": 0.4732,
+          "x": 0.7004,
+          "y": 0.4464,
           "uniqueID": "id-1367",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": true
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape4",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape5",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Rectangle",
+          "x": 0.2533,
+          "y": 0.5357,
+          "uniqueID": "id-1373",
+          "ioValues": [
+            {
+              "name": "x length",
+              "ioValue": 3.5
+            },
+            {
+              "name": "y length",
+              "ioValue": 14.5,
+              "currentEquation": "Door_Width - 3.5"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.4524,
+          "uniqueID": "id-1377",
+          "name": "Door_Width",
+          "options": []
+        },
+        {
+          "atomType": "Extrude",
+          "x": 0.3525,
+          "y": 0.4732,
+          "uniqueID": "id-1380",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "height",
+              "ioValue": 1.5,
+              "currentEquation": "1.5"
+            }
+          ]
+        },
+        {
+          "atomType": "Rotate",
+          "x": 0.4663,
+          "y": 0.4464,
+          "uniqueID": "id-1384",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "x-axis degrees",
+              "ioValue": 0,
+              "currentEquation": "0"
+            },
+            {
+              "name": "y-axis degrees",
+              "ioValue": 0,
+              "currentEquation": "0"
+            },
+            {
+              "name": "z-axis degrees",
+              "ioValue": 90,
+              "currentEquation": "90"
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.5681,
+          "y": 0.4732,
+          "uniqueID": "id-1391",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 9,
+              "currentEquation": "Door_Width/2"
+            },
+            {
+              "name": "yDist",
+              "ioValue": 32.25,
+              "currentEquation": "Door_Height/2 - 3.5/2"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Rotate",
+          "x": 0.4173,
+          "y": 0.631,
+          "uniqueID": "id-1397",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "x-axis degrees",
+              "ioValue": 0
+            },
+            {
+              "name": "y-axis degrees",
+              "ioValue": 0,
+              "currentEquation": "0"
+            },
+            {
+              "name": "z-axis degrees",
+              "ioValue": 15,
+              "currentEquation": "15"
+            }
+          ]
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.7156,
+          "y": 0.753,
+          "uniqueID": "id-1404",
           "ioValues": [
             {
               "name": "makeDisjoint",
@@ -3722,29 +3875,56 @@
           ]
         },
         {
-          "atomType": "Rectangle",
-          "x": 0.2917,
-          "y": 0.7827,
-          "uniqueID": "id-1373",
+          "atomType": "Move",
+          "x": 0.5582,
+          "y": 0.8244,
+          "uniqueID": "id-1410",
           "ioValues": [
             {
-              "name": "x length",
-              "ioValue": 3.5
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
             },
             {
-              "name": "y length",
-              "ioValue": 11,
-              "currentEquation": "Door_Width - 7"
+              "name": "xDist",
+              "ioValue": 9,
+              "currentEquation": "Door_Width/2"
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0,
+              "currentEquation": "0"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0
             }
           ]
         },
         {
-          "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.4524,
-          "uniqueID": "id-1377",
-          "name": "Door_Width",
-          "options": []
+          "atomType": "Move",
+          "x": 0.5655,
+          "y": 0.6339,
+          "uniqueID": "id-1416",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 9,
+              "currentEquation": "Door_Width/2"
+            },
+            {
+              "name": "yDist",
+              "ioValue": -32.25,
+              "currentEquation": "-Door_Height/2 + 3.5/2"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0
+            }
+          ]
         },
         {
           "atomType": "Output",
@@ -3778,6 +3958,56 @@
         {
           "ap2Name": "Shape2",
           "ap1ID": "id-1363",
+          "ap2ID": "id-1367"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1363",
+          "ap2ID": "id-1397"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-1367",
+          "ap2ID": "id-1404"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1373",
+          "ap2ID": "id-1380"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1380",
+          "ap2ID": "id-1384"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1384",
+          "ap2ID": "id-1391"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1384",
+          "ap2ID": "id-1416"
+        },
+        {
+          "ap2Name": "Shape3",
+          "ap1ID": "id-1391",
+          "ap2ID": "id-1367"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1397",
+          "ap2ID": "id-1410"
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-1410",
+          "ap2ID": "id-1404"
+        },
+        {
+          "ap2Name": "Shape4",
+          "ap1ID": "id-1416",
           "ap2ID": "id-1367"
         }
       ],
