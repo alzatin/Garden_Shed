@@ -3605,25 +3605,28 @@
         {
           "name": "Shape4",
           "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape5",
+          "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
     },
     {
       "atomType": "Molecule",
-      "x": 0.3313,
-      "y": 0.8631,
+      "x": 0.3327,
+      "y": 0.878,
       "uniqueID": "id-822",
       "name": "Door",
       "ioValues": [
         {
           "name": "Door_Height",
-          "ioValue": 68,
-          "currentEquation": "68"
+          "ioValue": 65
         },
         {
           "name": "Door_Width",
-          "ioValue": 18,
-          "currentEquation": "18"
+          "ioValue": 28,
+          "currentEquation": "ShedWidth/2 - 7"
         }
       ],
       "topLevel": false,
@@ -3641,7 +3644,7 @@
             },
             {
               "name": "y length",
-              "ioValue": 68,
+              "ioValue": 65,
               "currentEquation": "Door_Height"
             }
           ]
@@ -3666,7 +3669,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 18,
+              "ioValue": 28,
               "currentEquation": "Door_Width"
             },
             {
@@ -3682,8 +3685,8 @@
         },
         {
           "atomType": "Extrude",
-          "x": 0.3472,
-          "y": 0.2173,
+          "x": 0.3459,
+          "y": 0.2411,
           "uniqueID": "id-1363",
           "ioValues": [
             {
@@ -3699,8 +3702,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.7004,
-          "y": 0.4464,
+          "x": 0.672,
+          "y": 0.2292,
           "uniqueID": "id-1367",
           "ioValues": [
             {
@@ -3741,7 +3744,7 @@
             },
             {
               "name": "y length",
-              "ioValue": 14.5,
+              "ioValue": 24.5,
               "currentEquation": "Door_Width - 3.5"
             }
           ]
@@ -3800,8 +3803,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.5681,
-          "y": 0.4732,
+          "x": 0.5675,
+          "y": 0.4077,
           "uniqueID": "id-1391",
           "ioValues": [
             {
@@ -3810,12 +3813,12 @@
             },
             {
               "name": "xDist",
-              "ioValue": 9,
+              "ioValue": 14,
               "currentEquation": "Door_Width/2"
             },
             {
               "name": "yDist",
-              "ioValue": 32.25,
+              "ioValue": 30.75,
               "currentEquation": "Door_Height/2 - 3.5/2"
             },
             {
@@ -3852,8 +3855,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.7156,
-          "y": 0.753,
+          "x": 0.787,
+          "y": 0.4851,
           "uniqueID": "id-1404",
           "ioValues": [
             {
@@ -3871,13 +3874,17 @@
             {
               "name": "Shape3",
               "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape4",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
         },
         {
           "atomType": "Move",
-          "x": 0.5582,
-          "y": 0.8244,
+          "x": 0.5112,
+          "y": 0.6786,
           "uniqueID": "id-1410",
           "ioValues": [
             {
@@ -3886,7 +3893,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 9,
+              "ioValue": 14,
               "currentEquation": "Door_Width/2"
             },
             {
@@ -3902,8 +3909,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.5655,
-          "y": 0.6339,
+          "x": 0.5549,
+          "y": 0.5506,
           "uniqueID": "id-1416",
           "ioValues": [
             {
@@ -3912,12 +3919,12 @@
             },
             {
               "name": "xDist",
-              "ioValue": 9,
+              "ioValue": 14,
               "currentEquation": "Door_Width/2"
             },
             {
               "name": "yDist",
-              "ioValue": -32.25,
+              "ioValue": -30.75,
               "currentEquation": "-Door_Height/2 + 3.5/2"
             },
             {
@@ -3928,19 +3935,19 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.2976,
-          "y": 0.8482,
+          "x": 0.6349,
+          "y": 0.8452,
           "uniqueID": "id-1424",
           "name": "Grooved Panel",
           "ioValues": [
             {
               "name": "WidthPanel",
-              "ioValue": 68,
-              "currentEquation": "Door_Height"
+              "ioValue": 28,
+              "currentEquation": "Door_Width"
             },
             {
               "name": "HeightPanel",
-              "ioValue": 68,
+              "ioValue": 65,
               "currentEquation": "Door_Height"
             }
           ],
@@ -4167,11 +4174,11 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 68
+                  "ioValue": 28
                 },
                 {
                   "name": "y length",
-                  "ioValue": 68
+                  "ioValue": 65
                 }
               ]
             },
@@ -4187,7 +4194,7 @@
                 },
                 {
                   "name": "y length",
-                  "ioValue": 68
+                  "ioValue": 65
                 }
               ]
             },
@@ -4235,7 +4242,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -34,
+                  "ioValue": -14,
                   "currentEquation": "- WidthPanel /2"
                 },
                 {
@@ -4316,6 +4323,86 @@
           "fileTypeVersion": 1
         },
         {
+          "atomType": "Move",
+          "x": 0.754,
+          "y": 0.8065,
+          "uniqueID": "id-1493",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 14,
+              "currentEquation": "Door_Width/2"
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0
+            },
+            {
+              "name": "zDist",
+              "ioValue": -0.5,
+              "currentEquation": "-.5"
+            }
+          ]
+        },
+        {
+          "atomType": "Rotate",
+          "x": 0.8664,
+          "y": 0.4792,
+          "uniqueID": "id-1500",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "x-axis degrees",
+              "ioValue": 90,
+              "currentEquation": "90"
+            },
+            {
+              "name": "y-axis degrees",
+              "ioValue": 0,
+              "currentEquation": "0"
+            },
+            {
+              "name": "z-axis degrees",
+              "ioValue": -90,
+              "currentEquation": "-90"
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.8929,
+          "y": 0.7946,
+          "uniqueID": "id-1506",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": -12,
+              "currentEquation": "-ShedDepth/2"
+            },
+            {
+              "name": "yDist",
+              "ioValue": 31.5,
+              "currentEquation": "(ShedWidth - 7 )/2"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 32.5,
+              "currentEquation": "Door_Height/2"
+            }
+          ]
+        },
+        {
           "atomType": "Output",
           "x": 0.98,
           "y": 0.5,
@@ -4390,6 +4477,11 @@
           "ap2ID": "id-1410"
         },
         {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1404",
+          "ap2ID": "id-1500"
+        },
+        {
           "ap2Name": "Shape 1",
           "ap1ID": "id-1410",
           "ap2ID": "id-1404"
@@ -4398,6 +4490,26 @@
           "ap2Name": "Shape4",
           "ap1ID": "id-1416",
           "ap2ID": "id-1367"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1424",
+          "ap2ID": "id-1493"
+        },
+        {
+          "ap2Name": "Shape3",
+          "ap1ID": "id-1493",
+          "ap2ID": "id-1404"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-1500",
+          "ap2ID": "id-1506"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-1506",
+          "ap2ID": "id-824"
         }
       ],
       "fileTypeVersion": 1
@@ -4503,6 +4615,11 @@
       "ap2Name": "number or geometry",
       "ap1ID": "id-812",
       "ap2ID": "id-2"
+    },
+    {
+      "ap2Name": "Shape4",
+      "ap1ID": "id-822",
+      "ap2ID": "id-812"
     }
   ],
   "unitsKey": "Inches",
